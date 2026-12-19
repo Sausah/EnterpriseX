@@ -39,6 +39,9 @@ test-results/
 playwright-report/
 blob-report/
 
+# Local runtime data
+.local/
+
 # IDE
 .vscode/
 .idea/

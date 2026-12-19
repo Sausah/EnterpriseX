@@ -1,4 +1,4 @@
-﻿-- CreateTable
+-- CreateTable
 CREATE TABLE "Organization" (
     "id" TEXT NOT NULL,
     "code" TEXT NOT NULL,

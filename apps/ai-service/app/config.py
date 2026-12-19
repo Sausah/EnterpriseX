@@ -2,6 +2,14 @@
 
 import os
 from dataclasses import dataclass
+from pathlib import Path
+
+from dotenv import load_dotenv
+
+# Load root .env and service-local .env so JWT_ACCESS_SECRET always matches Core API
+_here = Path(__file__).resolve()
+load_dotenv(_here.parents[1] / ".env")
+load_dotenv(_here.parents[3] / ".env")
 
 
 @dataclass(frozen=True)
