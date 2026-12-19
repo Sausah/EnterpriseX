@@ -1,0 +1,32 @@
+{
+  "name": "enterprisex-erp",
+  "version": "1.0.0",
+  "private": true,
+  "description": "EnterpriseX Integrated ERP Platform — Orion LMS Technical Evaluation",
+  "workspaces": [
+    "packages/*",
+    "apps/api",
+    "apps/web"
+  ],
+  "scripts": {
+    "build": "npm run build -w @enterprisex/shared && npm run build -w @enterprisex/api && npm run build -w @enterprisex/web",
+    "build:shared": "npm run build -w @enterprisex/shared",
+    "build:api": "npm run build -w @enterprisex/api",
+    "build:web": "npm run build -w @enterprisex/web",
+    "dev:api": "npm run dev -w @enterprisex/api",
+    "dev:worker": "npm run worker -w @enterprisex/api",
+    "dev:web": "npm run dev -w @enterprisex/web",
+    "typecheck": "npm run typecheck -w @enterprisex/shared && npm run typecheck -w @enterprisex/api && npm run typecheck -w @enterprisex/web",
+    "lint": "npm run lint -w @enterprisex/api && npm run lint -w @enterprisex/web",
+    "test": "npm run test -w @enterprisex/api && npm run test -w @enterprisex/web",
+    "test:api": "npm run test -w @enterprisex/api",
+    "test:web": "npm run test -w @enterprisex/web",
+    "db:generate": "npm run db:generate -w @enterprisex/api",
+    "db:migrate": "npm run db:migrate -w @enterprisex/api",
+    "db:seed": "npm run db:seed -w @enterprisex/api"
+  },
+  "engines": {
+    "node": ">=20.0.0",
+    "npm": ">=10.0.0"
+  }
+}
